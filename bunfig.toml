@@ -1,0 +1,3 @@
+[serve.static]
+env = "PUBLIC_*"  # only inline env vars starting with PUBLIC_ (recommended)
+plugins = ["bun-plugin-tailwind"]
